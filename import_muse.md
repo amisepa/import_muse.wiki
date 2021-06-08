@@ -4,7 +4,7 @@ Requirements: Matlab and EEGLAB installed on your computer.
 
 Clone the import_muse repo in: eeglab > plugins or through EEGLAB's extension manager if you are using the GUI.
 
-## Example 1: Importing, filtering, and plotting EEG data
+## Example 1: Importing EEG data, filtering, importing channel locations, cleaning artifacts automatically, plotting raw EEG data and power spectra. 
 
 1) Select your file to import: 
 
@@ -31,7 +31,36 @@ Clone the import_muse repo in: eeglab > plugins or through EEGLAB's extension ma
 
 ![](https://github.com/amisepa/import_muse/blob/main/wiki/img8.png)
 
-5) Plot data
+5) Import channel locations/coordinates
 
 ![](https://github.com/amisepa/import_muse/blob/main/wiki/img9.png)
 
+![](https://github.com/amisepa/import_muse/blob/main/wiki/img10.png)
+
+![](https://github.com/amisepa/import_muse/blob/main/wiki/img11.png)
+
+6) Plot raw EEG data
+
+![](https://github.com/amisepa/import_muse/blob/main/wiki/img12.png)
+
+![](https://github.com/amisepa/import_muse/blob/main/wiki/img13.png)
+
+7) Automatically clean eye artifacts and high-frequency bursts
+
+![](https://github.com/amisepa/import_muse/blob/main/wiki/img14.png)
+
+![](https://github.com/amisepa/import_muse/blob/main/wiki/img15.png)
+
+![](https://github.com/amisepa/import_muse/blob/main/wiki/img16.png)
+
+8) Plot clean EEG data
+
+![](https://github.com/amisepa/import_muse/blob/main/wiki/img17.png)
+
+9) Plot power spectra
+
+![](https://github.com/amisepa/import_muse/blob/main/wiki/img18.png)
+
+![](https://github.com/amisepa/import_muse/blob/main/wiki/img19.png)
+
+![](https://github.com/amisepa/import_muse/blob/main/wiki/img20.png)
