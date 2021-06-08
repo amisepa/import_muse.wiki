@@ -4,7 +4,7 @@ Requirements: Matlab and EEGLAB installed on your computer.
 
 Clone the import_muse repo in: eeglab > plugins or through EEGLAB's extension manager if you are using the GUI.
 
-## Example 1: Importing EEG data, filtering, importing channel locations, cleaning artifacts automatically, plotting raw EEG data and power spectra. 
+## Importing EEG data, filtering, importing channel locations, cleaning artifacts automatically, plotting raw EEG data and power spectra. 
 
 1) Select your file to import: 
 
@@ -64,3 +64,7 @@ Clone the import_muse repo in: eeglab > plugins or through EEGLAB's extension ma
 ![](https://github.com/amisepa/import_muse/blob/main/wiki/img19.png)
 
 ![](https://github.com/amisepa/import_muse/blob/main/wiki/img20.png)
+
+
+## More info on EEGLAB: https://eeglab.org/
+
